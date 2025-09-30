@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Hub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #121212;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #1e1e1e;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;i
+    }
+    .games {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .game {
+      background: #222;
+      border-radius: 10px;
+      margin: 15px;
+      padding: 15px;
+      width: 200px;
+      transition: 0.3s;
+    }
+    .game:hover {
+      background: #333;
+      transform: scale(1.05);
+    }
+    .game img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    a {
+      text-decoration: none;
+      color: #00ffcc;
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🎮 Game Hub - Click & Play
+  </header>
+
+  <div class="games">
+    <div class="game">
+      <img src="https://i.ibb.co/N7jzFQn/snake.png" alt="Snake">
+      <a href="https://playsnake.org" target="_blank">Play Snake</a>
+    </div>
+
+    <div class="game">
+      <img src="https://i.ibb.co/Jst1F3W/tetris.png" alt="Tetris">
+      <a href="https://tetris.com/play-tetris" target="_blank">Play Tetris</a>
+    </div>
+
+    <div class="game">
+      <img src="https://i.ibb.co/Z6Pkx0S/pacman.png" alt="Pac-Man">
+      <a href="https://freepacman.org" target="_blank">Play Pac-Man</a>
+    </div>
+
+    <div class="game">
+      <img src="https://i.ibb.co/SdZrHgN/flappy.png" alt="Flappy Bird">
+      <a href="https://flappybird.io" target="_blank">Play Flappy Bird</a>
+    </div>
+  </div>
+</body>
+</html>
